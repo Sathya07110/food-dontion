@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="380" viewBox="0 0 600 380">
+  <rect width="600" height="380" rx="20" fill="#E7F5EA"/>
+  <circle cx="300" cy="155" r="82" fill="#FFFFFF" stroke="#238636" stroke-width="4"/>
+  <text x="300" y="176" text-anchor="middle" font-size="68">🥗</text>
+  <text x="300" y="285" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#162B1D">Fresh Veg Meals</text>
+  <text x="300" y="318" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#4B6353">Verified FoodLoop Donation</text>
+</svg>
